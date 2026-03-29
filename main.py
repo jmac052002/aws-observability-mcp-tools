@@ -5,6 +5,7 @@ from typing import Any, Optional
 import boto3
 from botocore.exceptions import BotoCoreError, ClientError
 from mcp.server.fastmcp import FastMCP
+from datetime import datetime, timezone, timedelta 
 
 mcp: FastMCP[Any] = FastMCP("Joseph AWS Observability MCP", json_response=True)
 
